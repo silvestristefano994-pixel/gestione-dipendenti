@@ -1,0 +1,5 @@
+{
+  "name": "HR Management Dashboard",
+  "description": "An all-in-one Human Resources management application for employers to manage employees, PPE, equipment, documents, and leaves. Employees can view their data, request leaves, and sign for deliveries.",
+  "requestFramePermissions": []
+}
